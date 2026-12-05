@@ -5,3 +5,5 @@ data/
 __pycache__/
 .ipynb_checkpoints/
 docs/*.pdf
+.agents/
+.claude/
