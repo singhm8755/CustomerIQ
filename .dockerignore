@@ -1,0 +1,11 @@
+venv/
+data/
+.env
+.git/
+notebooks/
+docs/
+__pycache__/
+.ipynb_checkpoints/
+.agents/
+.claude/
+.DS_Store

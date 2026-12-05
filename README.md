@@ -104,6 +104,15 @@ echo 'GROQ_API_KEY=your_key_here' > .env   # free key from console.groq.com
 streamlit run app.py
 ```
 
+### Or run it with Docker
+
+```bash
+docker build -t customeriq .
+docker run --rm -p 8501:8501 --env-file .env customeriq
+```
+
+Then open http://localhost:8501. The API key is passed in at run time and never baked into the image.
+
 To re-run the full analysis notebooks, install `requirements-dev.txt` and download the data (below) into a `data/` folder.
 
 ## Data
