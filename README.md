@@ -7,6 +7,19 @@
 
 ---
 
+## Screenshots
+
+**Overview:** headline KPIs, revenue by department and shopping by hour
+![Overview](docs/images/overview.png)
+
+**Action list:** 78 high-value customers to contact first, sorted by revenue at risk
+![Action list](docs/images/action_list.png)
+
+**Ask your data:** plain-English questions turned into safe, read-only SQL
+![Ask your data](docs/images/ask_your_data.png)
+
+---
+
 ## The business problem
 
 A grocery retailer has 2,500 loyal households and $7.4M of grocery revenue over two years. It needs to know:
